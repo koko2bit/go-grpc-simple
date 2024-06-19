@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package calculator;
 
-option go_package = "github.com/saeedjhn/go-grpc/calculator/proto";
+option go_package = "github.com/saeedjhn/go-grpc/calculator/goproto";
 
 message SumRequest {
   int32 first_num = 1;
